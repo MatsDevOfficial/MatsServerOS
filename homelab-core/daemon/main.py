@@ -15,7 +15,7 @@ logger = logging.getLogger("homelab-core")
 
 
 def init_services():
-    services = load_services
+    services = load_services()
     for service in services:
         service["status"] = ServiceStatus.STOPPED
         service["restarts"] = 0

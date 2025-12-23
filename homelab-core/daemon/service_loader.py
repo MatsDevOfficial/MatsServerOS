@@ -6,5 +6,5 @@ def load_services(path="services"):
     for file in Path(path).glob("*.yaml"):
         with open(file) as f:
             data=yaml.safe_load(f)
-            services.apped(data)
+            services.append(data)
     return services
