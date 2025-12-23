@@ -1,0 +1,9 @@
+name: test-service
+image: nginx
+ports:
+  - "8080:80"
+
+env:
+  ENV: production
+restart_policy:
+  max_restarts: 3
