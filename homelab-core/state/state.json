@@ -1,0 +1,6 @@
+{
+  "test-service": {
+    "status": "stopped",
+    "restarts": 0
+  }
+}
